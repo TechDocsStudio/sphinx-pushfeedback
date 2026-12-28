@@ -5,6 +5,10 @@ PushFeedback for Sphinx
 pages. Readers can rate a page, describe a problem, and attach an annotated
 screenshot without leaving your documentation.
 
+.. image:: https://raw.githubusercontent.com/TechDocsStudio/sphinx-pushfeedback/master/.github/images/pushfeedback-sphinx.png
+   :alt: A documentation page with a vertical Feedback tab on the right edge.
+   :target: https://docs.pushfeedback.com/installation/sphinx
+
 Quick start
 -----------
 
@@ -39,14 +43,13 @@ Quick start
 Customize the widget
 --------------------
 
-To move the button and form to the bottom left and change the button label,
+To show the vertical **Feedback** tab on the right, as in the screenshot,
 add these settings to ``conf.py`` and rebuild your docs.
 
 .. code-block:: python
 
-   pushfeedback_button_position = "bottom-left"
-   pushfeedback_modal_position = "bottom-left"
-   pushfeedback_feedback_button_text = "Report a docs issue"
+   pushfeedback_button_position = "center-right"
+   pushfeedback_feedback_button_text = "Feedback"
 
 See the `Sphinx integration guide <https://docs.pushfeedback.com/installation/sphinx>`_
 for more configuration examples.
